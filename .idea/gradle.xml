@@ -13,7 +13,7 @@
           </set>
         </option>
         <option name="resolveExternalAnnotations" value="true" />
-        <option name="myGradleHome" value="C:\Users\User\Desktop\new n fancy gradle installation" />
+        <option name="myGradleHome" value="C:\Users\User\Downloads\gradle-9.9.4-bin\gradle-9.9.4" />
       </GradleProjectSettings>
     </option>
   </component>
